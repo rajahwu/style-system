@@ -1,0 +1,35 @@
+{
+  "repo": "trex-clarity",
+  "timestamp": "2025-12-09T06:56:39.380218",
+  "styleSystem": {
+    "designTokens": [
+      "web/src/styles.css",
+      "apps/admin/src/styles.css",
+      "apps/trex-clarity/styles.css"
+    ],
+    "colorPalettes": [],
+    "typography": [],
+    "spacingScale": [],
+    "componentStyles": [
+      "web/src/app/app.module.css",
+      "design-system/components/src/lib/components.module.css",
+      "apps/admin/src/app/app.module.css",
+      "apps/trex-clarity/app/app.module.css"
+    ],
+    "icons": [
+      "web/public/favicon.ico",
+      "apps/admin/public/favicon.ico",
+      "apps/trex-clarity/public/favicon.ico"
+    ],
+    "logos": [],
+    "illustrations": [],
+    "rawAssets": [],
+    "brandDocs": [],
+    "prompts": [],
+    "contentSchemas": [],
+    "unknownFiles": [
+      "web/src/assets/.gitkeep",
+      "apps/admin/src/assets/.gitkeep"
+    ]
+  }
+}

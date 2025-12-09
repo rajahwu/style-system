@@ -1,0 +1,29 @@
+{
+  "repo": "grindline-studio",
+  "timestamp": "2025-12-09T07:29:49.986114",
+  "styleSystem": {
+    "designTokens": [],
+    "colorPalettes": [
+      "#2E2E2E",
+      "#00A6A6",
+      "#FF5A5F",
+      "#FFC857",
+      "#fff",
+      "rgba"
+    ],
+    "typography": [],
+    "spacingScale": [],
+    "componentStyles": [],
+    "icons": [
+      "public/vite.svg",
+      "src/assets/react.svg"
+    ],
+    "logos": [],
+    "illustrations": [],
+    "rawAssets": [],
+    "brandDocs": [],
+    "prompts": [],
+    "contentSchemas": [],
+    "unknownFiles": []
+  }
+}

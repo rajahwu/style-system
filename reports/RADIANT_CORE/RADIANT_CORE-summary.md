@@ -1,0 +1,48 @@
+# Style System Summary: RADIANT_CORE
+
+**Timestamp:** 2025-12-09T07:29:45.492295
+
+- **designTokens:** 2 items
+  - docs/radiant-core-doctrine/tokens.json
+  - radiant-core/design/palettes/radiant-core-theme.json
+- **colorPalettes:** 22 items
+- **typography:** 0 items
+- **spacingScale:** 0 items
+- **componentStyles:** 0 items
+- **icons:** 11 items
+  - docs/radiant-core-doctrine/assets/compositions/00_doctrine_constellation.svg
+  - docs/radiant-core-doctrine/assets/compositions/00_doctrinte_constellation-geo.svg
+  - docs/radiant-core-doctrine/assets/diagrams/02_node_cluster.svg
+  - docs/radiant-core-doctrine/assets/diagrams/01_shell_pattern.svg
+  - docs/radiant-core-doctrine/assets/diagrams/00_doctrine_map.svg
+  - ... (6 more)
+- **logos:** 0 items
+- **illustrations:** 0 items
+- **rawAssets:** 0 items
+- **brandDocs:** 16 items
+  - archive/_radiant-core-backup/content-factor/docs/DESIGN.md
+  - archive/_radiant-core-backup/TEMPLATE/docs/DESIGN.md
+  - archive/_radiant-core-backup/vsm-school/docs/DESIGN.md
+  - archive/_radiant-core-backup/radiant-seven/docs/DESIGN.md
+  - archive/_radiant-core-backup/style-system/docs/DESIGN.md
+  - ... (11 more)
+- **prompts:** 61 items
+  - prompt-seed-bank/prompt_template.md
+  - archive/_radiant-core-backup/ai-tool-flow/links.md
+  - archive/_radiant-core-backup/ai-tool-flow/DEPLOYMENT.md
+  - archive/_radiant-core-backup/ai-tool-flow/dashboard.md
+  - archive/_radiant-core-backup/ai-tool-flow/README.md
+  - ... (56 more)
+- **contentSchemas:** 8 items
+  - docs/radiant-core-doctrine/tools/manifest-validator/subsystem.schema.json
+  - radiant-core/subsystems/vsm-school/subsystem.schema.json
+  - radiant-core/core/schemas/meta-summary.schema.json
+  - radiant-core/core/schemas/brand-design.schema.json
+  - radiant-core/core/schemas/dashboard.schema.json
+  - ... (3 more)
+- **unknownFiles:** 5 items
+  - docs/radiant-core-doctrine/assets/motion/full_signal_flow.lottie.json
+  - docs/radiant-core-doctrine/assets/motion/full_signal_flow.lottie.html
+  - docs/radiant-core-doctrine/design/assets/bundle-sections-01-01.md
+  - shuffle-timer/public/index.html
+  - shuffle-timer/public/assets/index-BLrw4gVs.js

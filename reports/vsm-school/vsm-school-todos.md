@@ -1,0 +1,10 @@
+# Style System Todos: vsm-school
+
+## Immediate Actions
+- [ ] Review the `manifest.json` to verify asset categorization.
+- [ ] Audit extracted colors for duplicates and consolidation opportunities.
+
+## Maintenance
+- [ ] Add a `brand.md` file if missing.
+- [ ] Ensure all icons are SVGs where possible for scalability.
+- [ ] Define Zod schemas for any CMS-driven content.

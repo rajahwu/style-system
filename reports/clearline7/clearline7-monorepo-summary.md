@@ -1,0 +1,56 @@
+# Style System Summary: clearline7-monorepo
+
+**Timestamp:** 2025-12-09T06:56:36.212200
+
+- **designTokens:** 4 items
+  - brand/design-repo/TOKENS_SOURCE/tokens.json
+  - apps/workspace/.next/dev/static/chunks/apps_workspace_src_app_globals_css_bad6b30c._.single.css
+  - apps/workspace/.next/dev/static/chunks/apps_workspace_src_app_globals_css_bad6b30c._.single.css.map
+  - apps/workspace/src/app/globals.css
+- **colorPalettes:** 80 items
+- **typography:** 7 items
+  - var(--font-sans)
+  - var(--font-mono)
+  - var(--default-font-family, ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji")
+  - var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace)
+  - var(--font-heading)
+  - ... (2 more)
+- **spacingScale:** 0 items
+- **componentStyles:** 4 items
+  - apps/workspace/.next/dev/static/chunks/[next]_internal_font_google_geist_a71539c9_module_css_bad6b30c._.single.css.map
+  - apps/workspace/.next/dev/static/chunks/[next]_internal_font_google_geist_a71539c9_module_css_bad6b30c._.single.css
+  - apps/workspace/.next/dev/static/chunks/[next]_internal_font_google_geist_mono_8d43a2aa_module_css_bad6b30c._.single.css
+  - apps/workspace/.next/dev/static/chunks/[next]_internal_font_google_geist_mono_8d43a2aa_module_css_bad6b30c._.single.css.map
+- **icons:** 16 items
+  - packages/components/coverage/favicon.png
+  - packages/theme/coverage/favicon.png
+  - packages/generators/coverage/favicon.png
+  - packages/set-definitions/coverage/favicon.png
+  - apps/landing/public/vite.svg
+  - ... (11 more)
+- **logos:** 2 items
+  - brand/design-repo/BRAND_KIT/clearline7_brand_elements_brand_system_spec_version_0.png
+  - brand/design-repo/BRAND_KIT/clearline7_brand_system_spec_version_0.jpg
+- **illustrations:** 0 items
+- **rawAssets:** 5 items
+  - brand/design-repo/BRAND_KIT/cl7-web-app.png
+  - packages/components/coverage/sort-arrow-sprite.png
+  - packages/theme/coverage/sort-arrow-sprite.png
+  - packages/generators/coverage/sort-arrow-sprite.png
+  - packages/set-definitions/coverage/sort-arrow-sprite.png
+- **brandDocs:** 0 items
+- **prompts:** 28 items
+  - scripts/generateAssetsFromPrompts.ts
+  - scripts/syncColorsToPrompts.ts
+  - brand/design-repo/PROMPTS/asset_prompts_boxkit.md
+  - brand/design-repo/PROMPTS/asset_prompts_federalflow.md
+  - brand/design-repo/PROMPTS/enhanced_image_prompts_clearline7.md
+  - ... (23 more)
+- **contentSchemas:** 0 items
+- **unknownFiles:** 69 items
+  - apps/workspace/.next/static/chunks/a6dad97d9634a72d.js
+  - apps/workspace/.next/static/chunks/d1f2cc3b182e2032.js
+  - apps/workspace/.next/static/chunks/d969ef2ef582cf1f.js
+  - apps/workspace/.next/static/chunks/turbopack-5484629810e97327.js
+  - apps/workspace/.next/static/chunks/4a7915243d1057e5.css
+  - ... (64 more)

@@ -1,0 +1,43 @@
+{
+  "repo": "dropframe",
+  "timestamp": "2025-12-09T07:29:49.447409",
+  "styleSystem": {
+    "designTokens": [],
+    "colorPalettes": [
+      "#646cff",
+      "#61dafb",
+      "#888",
+      "#3B3B3B",
+      "#008C99",
+      "#C94742",
+      "#FFC857"
+    ],
+    "typography": [],
+    "spacingScale": [],
+    "componentStyles": [],
+    "icons": [
+      "public/vite.svg",
+      "public/dropframe-monogram.svg",
+      "public/images/service-icon-5-operational-consulting.webp",
+      "public/images/service-icon-2-creative-production.webp",
+      "public/images/service-icon-4-launch-campaigns.webp",
+      "public/images/service-icon-3-ecommerce-enable.webp",
+      "src/assets/dropframe-studio-log.svg"
+    ],
+    "logos": [
+      "public/dropframe-watermark.svg",
+      "public/images/service-icon-1-brand-systems.webp"
+    ],
+    "illustrations": [],
+    "rawAssets": [],
+    "brandDocs": [],
+    "prompts": [],
+    "contentSchemas": [],
+    "unknownFiles": [
+      "public/images/service-icon-3-ecommerce-enable.webp:Zone.Identifier",
+      "public/images/service-icon-2.webp:Zone.Identifier",
+      "public/images/service-icon-4-launch-campaigns.webp:Zone.Identifier",
+      "src/assets/service-icon-5-operational-consulting.webp:Zone.Identifier"
+    ]
+  }
+}
