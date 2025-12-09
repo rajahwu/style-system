@@ -1,0 +1,19 @@
+{
+  "repo": "stylesystem",
+  "timestamp": "2025-12-09T07:29:50.507242",
+  "styleSystem": {
+    "designTokens": [],
+    "colorPalettes": [],
+    "typography": [],
+    "spacingScale": [],
+    "componentStyles": [],
+    "icons": [],
+    "logos": [],
+    "illustrations": [],
+    "rawAssets": [],
+    "brandDocs": [],
+    "prompts": [],
+    "contentSchemas": [],
+    "unknownFiles": []
+  }
+}

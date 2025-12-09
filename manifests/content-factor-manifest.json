@@ -1,0 +1,59 @@
+{
+  "repo": "content-factor",
+  "timestamp": "2025-12-09T07:29:47.630481",
+  "styleSystem": {
+    "designTokens": [
+      "web_app/tailwind.config.js"
+    ],
+    "colorPalettes": [
+      "#F97316",
+      "#06B6D4",
+      "#84CC16",
+      "#2563EB",
+      "#EC4899",
+      "#F9FAFB",
+      "#FFFFFF",
+      "#E5E7EB",
+      "rgba"
+    ],
+    "typography": [],
+    "spacingScale": [],
+    "componentStyles": [],
+    "icons": [
+      "web_app/public/vite.svg",
+      "web_app/src/assets/react.svg"
+    ],
+    "logos": [
+      "data/artifacts/screenshots/project-explainer-20251026-ceb1-brand-kit.png",
+      "design/brand-kit/logo-orange.svg",
+      "design/brand-kit/brand-kit.png"
+    ],
+    "illustrations": [],
+    "rawAssets": [
+      "docs/initiation/pipeline-flow.png",
+      "data/artifacts/screenshots/project-explainer-20251026-6ljk-mood-board.png",
+      "design/brand-kit/mood-board.png"
+    ],
+    "brandDocs": [],
+    "prompts": [
+      "design/prompts/icons.md",
+      "design/prompts/emojis.md",
+      "design/prompts/navigation.md",
+      "design/prompts/ui.md",
+      "sync/schemas/prompt-map.schema.json"
+    ],
+    "contentSchemas": [
+      "docs/web_portal/.astro/types.d.ts",
+      "docs/web_portal/.astro/collections/storytelling.schema.json",
+      "docs/web_portal/.astro/collections/philosophy.schema.json",
+      "docs/web_portal/.astro/collections/manuals.schema.json",
+      "web_app/src/types.ts",
+      "sync/schemas/prompt-map.schema.json",
+      "sync/schemas/reflection.schema.json",
+      "sync/schemas/vault-entry.schema.json"
+    ],
+    "unknownFiles": [
+      "docs/web_portal/public/styles/global.css"
+    ]
+  }
+}

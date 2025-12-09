@@ -1,0 +1,32 @@
+{
+  "repo": "vsm-school",
+  "timestamp": "2025-12-09T07:29:50.579440",
+  "styleSystem": {
+    "designTokens": [
+      "web/tailwind.config.js"
+    ],
+    "colorPalettes": [
+      "#1C2C4B",
+      "#A78A55",
+      "#4A4A4A",
+      "#F5F5F5"
+    ],
+    "typography": [],
+    "spacingScale": [],
+    "componentStyles": [],
+    "icons": [
+      "web/public/vite.svg"
+    ],
+    "logos": [],
+    "illustrations": [],
+    "rawAssets": [],
+    "brandDocs": [],
+    "prompts": [],
+    "contentSchemas": [],
+    "unknownFiles": [
+      "projects/tyler/assets/.gitkeep",
+      "projects/dropframe/assets/.gitkeep",
+      "projects/gridline/assets/.gitkeep"
+    ]
+  }
+}
